@@ -1,0 +1,57 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f3f8;
+  margin: 0;
+  padding: 0;
+}
+
+header h1 {
+  background-color: #284B69; 
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin: 0;
+  font-size: 24px;
+}
+
+.listagem {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 30px;
+}
+
+.carro {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  width: 280px;
+  padding: 10px;
+  text-align: left;
+  transition: transform 0.2s;
+}
+
+.carro:hover {
+  transform: translateY(-5px);
+}
+
+.carro img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.carro h2 {
+  color: #0056c9;
+  font-size: 18px;
+  margin: 5px 0;
+}
+
+
+.carro p {
+  font-size: 14px;
+  color: #333;
+  margin: 0;
+}

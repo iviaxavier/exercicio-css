@@ -1,0 +1,41 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f3f8;
+  margin: 0;
+  padding: 0;
+}
+
+header h1 {
+  background-color: #284B69; 
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin: 0;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.livro {
+  background-color: white;
+  width: 80%;
+  margin-left: 200px;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 20px;
+  display: flex;
+  gap: 15px;
+  text-align:justify;
+
+}
+
+.livro img {
+ width: 100px;
+ border-radius: 4px;
+
+}
+
+h2{
+  margin-top: 0;
+  padding-top: 0;
+  color: #284B69;
+}
